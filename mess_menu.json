@@ -1,0 +1,27 @@
+{
+  "breakfast": [
+    {"name": "Idli (2 pieces)", "calories": 120},
+    {"name": "Poha", "calories": 250},
+    {"name": "Omelette", "calories": 150},
+    {"name": "Bread Butter", "calories": 220},
+    {"name": "Milk", "calories": 120}
+  ],
+  "lunch": [
+    {"name": "Rice (1 bowl)", "calories": 200},
+    {"name": "Dal", "calories": 180},
+    {"name": "Paneer Curry", "calories": 250},
+    {"name": "Chicken Curry", "calories": 300},
+    {"name": "Chapati", "calories": 120}
+  ],
+  "dinner": [
+    {"name": "Rice", "calories": 200},
+    {"name": "Chapati", "calories": 120},
+    {"name": "Vegetable Curry", "calories": 150},
+    {"name": "Egg Curry", "calories": 220}
+  ],
+  "snacks": [
+    {"name": "Banana", "calories": 90},
+    {"name": "Roasted Peanuts", "calories": 150},
+    {"name": "Boiled Eggs", "calories": 155}
+  ]
+}
